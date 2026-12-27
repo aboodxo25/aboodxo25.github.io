@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.aboodxo25.twa",
+      "sha256_cert_fingerprints": [
+        "C1:AB:6C:80:08:FE:30:78:48:C8:76:10:36:75:0E:8D:D8:19:21:22:81:71:87:F6:DC:0E:80:E1:18:72:CE:41"
+      ]
+    }
+  }
+]
